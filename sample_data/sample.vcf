@@ -1,0 +1,8 @@
+##fileformat=VCFv4.2
+##source=BioVariantExplorer
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+1	1000	.	A	G	60	PASS	.
+1	1200	.	T	C	45	PASS	.
+1	1500	.	G	A	50	PASS	.
+2	2000	.	C	T	70	PASS	.
+2	3000	.	A	C	80	PASS	.
